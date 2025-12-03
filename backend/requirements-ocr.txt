@@ -1,0 +1,4 @@
+# Full OCR capabilities (slow installation)
+# Install with: pip install -r requirements-ocr.txt
+PaddlePaddle==2.6.1
+paddleocr==2.7.0.3
